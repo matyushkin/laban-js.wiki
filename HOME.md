@@ -1,6 +1,6 @@
 For a demo project we propose to create seven items, which I have listed below:
 
-# WebPage structure
+## WebPage structure
 
 3 buttons to select the level of experience:
 * Beginner. 
@@ -22,7 +22,7 @@ The choice of level determines input forms prefilled content (placeholders) with
 So we need to write a function that returns the appropriate pseudorandom values depending on experience level.
 
 
-# Table with codes for the combination
+## Table with codes for the combination
 The numbers in the combinations string correspond to the various categories in the improvisation method proposed by Laban.
 
 | Number | Category                  | Possible options                                           |
