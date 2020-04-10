@@ -23,6 +23,7 @@ So we need to write a function that returns the appropriate pseudorandom values 
 
 
 # Table with codes for the combination
+The numbers in the combinations string correspond to the various categories in the improvisation method proposed by Laban.
 
 | Number | Category                  | Possible options                                           |
 | ----- | -------------------------- | ------------------------------------------------------------ |
@@ -35,6 +36,10 @@ So we need to write a function that returns the appropriate pseudorandom values 
 | 7     | figure                     | circle, line, broken line, point, triangle, quadrangle  |
 
 ## How the program works
-1. The user enters the combination consisting of numbers from 0 to 6, for example `6125`.
-1. The user enters the interval between repetitions of the combination in seconds, for example `5`.
-3. The user enters the number of times the combination is repeated, for example `3`.
+
+1. Enter the combination consisting of numbers from 1 to 7, for example `6125`.
+1. Enter the interval between repetitions of the combination in seconds, for example `5`.
+3. Enter the number of times the combination is repeated, for example `3`.
+4. Click the button to play commands by voice.
+
+The user can also use data that is already contained in the placeholder. Then just click the "Play" button.
