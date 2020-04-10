@@ -1,8 +1,10 @@
 For a demo project we propose to create seven items, which I have listed below:
+
 3 buttons to select the level of experience:
 * Beginner. 
 * Middle.
 * Advanced. 
+
 3 input forms:
 * The combination of the codes (for now just a string of numbers).
 * The rest time between combinations ( seconds, integer).
@@ -10,7 +12,9 @@ For a demo project we propose to create seven items, which I have listed below:
 And the last element – button to start training on the selected level data.
 
 The choice of level determines input forms prefilled content (placeholders) with random numbers from the corresponding intervals (this is only for example, we define it more precisely during demo test):
+
 * Beginner level: a combination of 3-5 of characters, rest 10-15 seconds, the number of repetitions 2-3.
 * Middle level: a combination of 5-7 characters, rest 5-10 seconds, the number of repetitions 3-4.
 * Advanced level: a combination of 7-10 characters, rest time 1-5, the number of repetitions 5-7.
+
 So we need to write a function that returns the appropriate pseudorandom values depending on experience level.
