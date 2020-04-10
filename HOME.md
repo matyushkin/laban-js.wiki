@@ -1,4 +1,4 @@
-For a demo project we propose to create seven items, which I have listed below:
+For a demo project we propose to create seven items, they are listed below:
 
 ## WebPage structure
 
